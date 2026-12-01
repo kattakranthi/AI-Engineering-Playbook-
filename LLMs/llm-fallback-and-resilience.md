@@ -326,7 +326,6 @@ class LLMService:
 
 This demonstrates the fallback concept. A production implementation should add bounded retries, circuit breakers, typed error handling, request deadlines, telemetry, and provider-specific security controls.
 
-## 8. Interview Explanation
 
 **Question: What happens if your LLM provider goes down?**
 
