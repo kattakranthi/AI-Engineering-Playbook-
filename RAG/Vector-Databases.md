@@ -1,6 +1,6 @@
 Vector databases are used to store and search embeddings (numerical representations of text, images, or other data) based on semantic similarity.
 
-For AI applications such as your BlackRock Red Oak compliance agent and MyLifePath chatbot, vector databases help retrieve the most relevant documents before sending context to an LLM.
+For AI applications such as compliance agent and  chatbot, vector databases help retrieve the most relevant documents before sending context to an LLM.
 
 There isn't one universally best vector database. The right choice depends on data volume, latency, filtering, cloud ecosystem, security, scalability, and operational requirements.
 1. Popular vector databases
